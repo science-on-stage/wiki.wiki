@@ -45,9 +45,9 @@ _-> Es gibt noch ältere Daten bei denen es eine csv je Webinar gibt, aber die m
 * Die `CollectorID` wird ja von *Surveymonkey* vergeben, ihr könnt aber den `CollectorName` vergeben. Lässt sich dieser im Nachhinein noch ändern? _-> ja, lässt sich ändern_
 * Sollen neben den unmittelbaren Bewertungen auch die Langzeitauswertungen an die Dozenten (gefiltert) weitergeleitet werden? _->Nein, aber wir sollten schon die Möglichkeit haben auch zu sehen wie die Webinare im Vergleich hier abschneiden_
   * Wenn ja, ist es sinnvoll, die Langzeitauswertungen in den gleichen Report zu packen (bzw. 2-3 weitere Parameter zu spezifizieren, die das flexibel machen)
-* Werden auch die Langzeitevaluationen immer identische Fragen beinhalten? _-> Idealerweise ja, aber da wir uns ja auch in dem Bereich Impact Measurement weiterentwickeln, könnten sich natürlich auch die Surveys weiterentwickeln _
+* Werden auch die Langzeitevaluationen immer identische Fragen beinhalten? _-> Idealerweise ja, aber da wir uns ja auch in dem Bereich Impact Measurement weiterentwickeln, könnten sich natürlich auch die Surveys weiterentwickeln_ 
 * Ausgabeformat: `pdf`, `html`, `doc`, alle als Option? _-> html als einziges Ausgabeformat eher nein. Bericht für Referenten muss auch editierbar sein_
-* Ist es denkbar, sogar einen Mailversand an den Dozenten aus *Markdown* heraus anzustoßen (eher in einer zweiten Iteration)? _-> Nein, ist immer ein persönlicher Versand, der auch durch unterschiedliche Personen bei uns erfolgt. _
+* Ist es denkbar, sogar einen Mailversand an den Dozenten aus *Markdown* heraus anzustoßen (eher in einer zweiten Iteration)? _-> Nein, ist immer ein persönlicher Versand, der auch durch unterschiedliche Personen bei uns erfolgt._
 * Gibt es Auswertungsanforderungen, die über einen (fast) vollautomatisierten Report **nicht** abgedeckt werden können? _-> Ich denke bei der offenen Frage am Ende (Kommentare, Feedback, Themenvorschläge) kann man jetzt nicht viel auswerten, das müssen wir uns immer anschauen, aber sonst fällt mir jetzt nichts ein_
 
 ## 2. aggregierte Auswertung der Surveys
