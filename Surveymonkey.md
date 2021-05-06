@@ -41,7 +41,7 @@ _-> Es gibt noch ältere Daten bei denen es eine csv je Webinar gibt, aber die m
 * Unterliegt das Feedback zu einzelnen Webinaren, das an einzelne Dozenten versendet wird auch den *Corporate Design*-Vorgaben oder darf das etwas "lascher" sein? _-> Die Farben sollten passen und irgendwo unser Logo drauf sein, aber insgesamt nicht so streng_
 * **Auswertung**
   * In welcher Form wertet ihr die Daten heute aus (Balkendiagramme, Tabellen...)? _-> Balkendiagramme bisher bzw. Kreisdiagramme. Die Frage nach der Uhrzeit haben wir nur in der Gesamtauswertung angeschaut und dann gruppiert nach Uhrzeiten._
-  * Wie wollt ihr das in Zukunft machen (wie vorher auch, andere Wünsche, ist uns überlassen...) _-> Wir sind hier offen für anderes. _
+  * Wie wollt ihr das in Zukunft machen (wie vorher auch, andere Wünsche, ist uns überlassen...) _-> Wir sind hier offen für anderes._ 
 * Die `CollectorID` wird ja von *Surveymonkey* vergeben, ihr könnt aber den `CollectorName` vergeben. Lässt sich dieser im Nachhinein noch ändern? _-> ja, lässt sich ändern_
 * Sollen neben den unmittelbaren Bewertungen auch die Langzeitauswertungen an die Dozenten (gefiltert) weitergeleitet werden? _->Nein, aber wir sollten schon die Möglichkeit haben auch zu sehen wie die Webinare im Vergleich hier abschneiden_
   * Wenn ja, ist es sinnvoll, die Langzeitauswertungen in den gleichen Report zu packen (bzw. 2-3 weitere Parameter zu spezifizieren, die das flexibel machen)
