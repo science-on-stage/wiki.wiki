@@ -36,25 +36,49 @@ Wir erstellen eine *RMarkdown*-Datei mit einem Parameter, der ein bestimmtes Web
 
 #### offene Fragen
 
-* In der CorrelCloud sind gibt es genau *4* *.csv*-Dateien, die *Surveymonkey* betreffen (`CollectorList.csv` und *Feedback*.csv*, jeweils für **DE** und **EU**.). Ist das im Live-Betriebgleich oder verstecken sich die Daten in einer Vielzahl von  Dateien? Wenn Letzteres, wie konsistent sind diese in den dafür vorgesehenen Ordnern abgespeichert und benannt?
-_-> Es gibt noch ältere Daten bei denen es eine csv je Webinar gibt, aber die müssen nicht unbeding eingebunden werden. Letztendlich sollte es je 4 Dateien pro "Art" der Umfrage (Direkt danach, 3 Monate danach, 6 Monate danach"). Die Bennenung können wir selber wählen. Irgendwie sollte man noch die Daten mit den Webinardanwesendheitsdaten matchen._
-* Unterliegt das Feedback zu einzelnen Webinaren, das an einzelne Dozenten versendet wird auch den *Corporate Design*-Vorgaben oder darf das etwas "lascher" sein? _-> Die Farben sollten passen und irgendwo unser Logo drauf sein, aber insgesamt nicht so streng_
-* **Auswertung**
-  * In welcher Form wertet ihr die Daten heute aus (Balkendiagramme, Tabellen...)? _-> Balkendiagramme bisher bzw. Kreisdiagramme. Die Frage nach der Uhrzeit haben wir nur in der Gesamtauswertung angeschaut und dann gruppiert nach Uhrzeiten._
-  * Wie wollt ihr das in Zukunft machen (wie vorher auch, andere Wünsche, ist uns überlassen...) _-> Wir sind hier offen für anderes._ 
-* Die `CollectorID` wird ja von *Surveymonkey* vergeben, ihr könnt aber den `CollectorName` vergeben. Lässt sich dieser im Nachhinein noch ändern? _-> ja, lässt sich ändern_
-* Sollen neben den unmittelbaren Bewertungen auch die Langzeitauswertungen an die Dozenten (gefiltert) weitergeleitet werden? _->Nein, aber wir sollten schon die Möglichkeit haben auch zu sehen wie die Webinare im Vergleich hier abschneiden_
+**Q:** In der CorrelCloud sind gibt es genau *4* *.csv*-Dateien, die *Surveymonkey* betreffen (`CollectorList.csv` und *Feedback*.csv*, jeweils für **DE** und **EU**.). Ist das im Live-Betriebgleich oder verstecken sich die Daten in einer Vielzahl von  Dateien? Wenn Letzteres, wie konsistent sind diese in den dafür vorgesehenen Ordnern abgespeichert und benannt?
+> **A:** Es gibt noch ältere Daten bei denen es eine csv je Webinar gibt, aber die müssen nicht unbeding eingebunden werden. Letztendlich sollte es je 4 Dateien pro "Art" der Umfrage (Direkt danach, 3 Monate danach, 6 Monate danach"). Die Bennenung können wir selber wählen. Irgendwie sollte man noch die Daten mit den Webinardanwesendheitsdaten matchen.
+
+
+**Q:** Unterliegt das Feedback zu einzelnen Webinaren, das an einzelne Dozenten versendet wird auch den *Corporate Design*-Vorgaben oder darf das etwas "lascher" sein? 
+> **A:** Die Farben sollten passen und irgendwo unser Logo drauf sein, aber insgesamt nicht so streng.
+
+
+**Q:** In welcher Form wertet ihr die Daten heute aus (Balkendiagramme, Tabellen...)? 
+> **A:** Balkendiagramme bisher bzw. Kreisdiagramme. Die Frage nach der Uhrzeit haben wir nur in der Gesamtauswertung angeschaut und dann gruppiert nach Uhrzeiten.
+**Q:** Wie wollt ihr das in Zukunft machen (wie vorher auch, andere Wünsche, ist uns überlassen...) 
+> **A:** Wir sind hier offen für anderes.
+
+
+**Q:** Die `CollectorID` wird ja von *Surveymonkey* vergeben, ihr könnt aber den `CollectorName` vergeben. Lässt sich dieser im Nachhinein noch ändern? 
+> **A:** ja, lässt sich ändern.
+
+
+**Q:** Sollen neben den unmittelbaren Bewertungen auch die Langzeitauswertungen an die Dozenten (gefiltert) weitergeleitet werden? 
+> **A:** Nein, aber wir sollten schon die Möglichkeit haben auch zu sehen wie die Webinare im Vergleich hier abschneiden
   * Wenn ja, ist es sinnvoll, die Langzeitauswertungen in den gleichen Report zu packen (bzw. 2-3 weitere Parameter zu spezifizieren, die das flexibel machen)
-* Werden auch die Langzeitevaluationen immer identische Fragen beinhalten? _-> Idealerweise ja, aber da wir uns ja auch in dem Bereich Impact Measurement weiterentwickeln, könnten sich natürlich auch die Surveys weiterentwickeln_ 
-* Ausgabeformat: `pdf`, `html`, `doc`, alle als Option? _-> html als einziges Ausgabeformat eher nein. Bericht für Referenten muss auch editierbar sein_
-* Ist es denkbar, sogar einen Mailversand an den Dozenten aus *Markdown* heraus anzustoßen (eher in einer zweiten Iteration)? _-> Nein, ist immer ein persönlicher Versand, der auch durch unterschiedliche Personen bei uns erfolgt._
-* Gibt es Auswertungsanforderungen, die über einen (fast) vollautomatisierten Report **nicht** abgedeckt werden können? _-> Ich denke bei der offenen Frage am Ende (Kommentare, Feedback, Themenvorschläge) kann man jetzt nicht viel auswerten, das müssen wir uns immer anschauen, aber sonst fällt mir jetzt nichts ein_
+
+**Q:** Werden auch die Langzeitevaluationen immer identische Fragen beinhalten? 
+> **A:** Idealerweise ja, aber da wir uns ja auch in dem Bereich Impact Measurement weiterentwickeln, könnten sich natürlich auch die Surveys weiterentwickeln
+
+
+**Q:** Ausgabeformat: `pdf`, `html`, `doc`, alle als Option? 
+> **A:** html als einziges Ausgabeformat eher nein. Bericht für Referenten muss auch editierbar sein.
+
+
+**Q:** Ist es denkbar, sogar einen Mailversand an den Dozenten aus *Markdown* heraus anzustoßen (eher in einer zweiten Iteration)? 
+> **A:** Nein, ist immer ein persönlicher Versand, der auch durch unterschiedliche Personen bei uns erfolgt.
+
+**Q:** Gibt es Auswertungsanforderungen, die über einen (fast) vollautomatisierten Report **nicht** abgedeckt werden können? 
+> **A:** Ich denke bei der offenen Frage am Ende (Kommentare, Feedback, Themenvorschläge) kann man jetzt nicht viel auswerten, das müssen wir uns immer anschauen, aber sonst fällt mir jetzt nichts ein
+
 
 ## 2. aggregierte Auswertung der Surveys
 
 #### offene Fragen
 
-* Wertet ihr *Surveymonkey*-Daten überhaupt regelmäßig aggregiert aus bzw. besteht hier Bedarf? _hier habe ich eine Beispieldatei in Slack geschickt_
+**Q:** Wertet ihr *Surveymonkey*-Daten überhaupt regelmäßig aggregiert aus bzw. besteht hier Bedarf? 
+> **A:** hier habe ich eine Beispieldatei in Slack geschickt
   * Wenn ja, müssten wir die Anforderungen hier nochmal abstecken. Ich kann mir vorstellen, dass die Auswertung dazu etwas flexibler sein muss.
 
 ## 3. ad hoc-Auswertungen
