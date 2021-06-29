@@ -1,4 +1,4 @@
-## [Separate csv-Dateien mit Script in einheitlichen Datensatz verwandeln]
+## [0.1 Separate csv-Dateien mit Script in einheitlichen Datensatz verwandeln]
 
 * Status: [proposed | rejected | accepted | deprecated |] <!-- optional -->
 * Deciders: Malte, Daniela 
