@@ -1,4 +1,4 @@
-## [[numbered] short title of solved problem and solution]
+## [Separate csv-Dateien mit Script in einheitlichen Datensatz verwandeln]
 
 * Status: [proposed | rejected | accepted | deprecated |] <!-- optional -->
 * Deciders: Malte, Daniela 
