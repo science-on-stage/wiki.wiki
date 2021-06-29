@@ -6,7 +6,7 @@
 
 ### Context and Problem Statement (Issue)
 
-Problem: Separate Entitäten für einen Datensatz: Die CollectorList.csv enthält Metainformationen zu den Webinaren (v.a. Name und Datum des Webinars), Feedback*.csv enthält Antworten zu einzelnen Survey-Items. Darüber hinaus leigt eine Trennung zwischen "DE"- bzw. "EU"-Workshops vor. Wie können diese Daten kombiniert werden, um sie dann auszuwerten?
+Problem: Separate Entitäten für einen Datensatz: Die CollectorList.csv enthält Metainformationen zu den Webinaren (v.a. Name und Datum des Webinars), Feedback*.csv enthält Antworten zu einzelnen Survey-Items. Darüber hinaus liegt eine Trennung zwischen "DE"- bzw. "EU"-Workshops vor. Wie können diese Daten kombiniert werden, um sie dann auszuwerten?
 
 ### Decision Outcome
 
