@@ -21,7 +21,8 @@ Because [justification. e.g., only option, which meets k.o. criterion | … | co
 `example.csv `
 `example.xlsx`
 
-### Positive Consequences or Negative Consequences <!-- optional -->
+<!-- optional -->
+### Positive Consequences or Negative Consequences 
 
 * [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
 * …
