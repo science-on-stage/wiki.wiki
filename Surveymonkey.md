@@ -1,8 +1,7 @@
 ## 0.1 Separate csv-Dateien mit Script in einheitlichen Datensatz verwandeln
 
-* Status: [proposed | rejected | accepted | deprecated |] <!-- optional -->
 * Deciders: Malte, Daniela 
-* Date: [2021-06-29] 
+* Date: 2021-06-29 
 
 ### Context and Problem Statement (Issue)
 
