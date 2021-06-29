@@ -19,12 +19,6 @@ Erstellen eines Scripts, um die Daten zu kombinieren. Die finale "joined" Tabell
 `aggregate_surveys.R`
 `helpers.R`
 
-### Positive Consequences or Negative Consequences <!-- optional -->
-
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
-
-
 -------------------------
 
 Zu jedem Seminar legt *Science on Stage* bis zu 3 anonymisierte Umfragen bei *Surveymonkey* an und versendet die Links an Teilnehmer des Webinars:
