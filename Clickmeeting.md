@@ -1,27 +1,24 @@
-[short title of solved problem and solution]
-Status: [proposed | rejected | accepted | deprecated | … | superseded by ADR-0005]
-Deciders: [list everyone involved in the decision]
-Date: [YYYY-MM-DD when the decision was last updated]
-Technical Story: [description | ticket/issue URL]
+Welcome to the science-on-stage wiki!
 
-Context and Problem Statement
+## [short title of solved problem and solution]
+
+* Status: [proposed | rejected | accepted | deprecated | <!-- optional -->
+* Deciders: [list everyone involved in the decision] <!-- optional -->
+* Date: [YYYY-MM-DD when the decision was last updated] <!-- optional -->
+
+### Context and Problem Statement (Issue)
+
 [Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
 
-Decision Drivers
-[driver 1, e.g., a force, facing concern, …]
-[driver 2, e.g., a force, facing concern, …]
-…
-Considered Options
-[option 1]
-[option 2]
-[option 3]
-…
-Decision Outcome
+### Decision Outcome
+
 Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
 
-Positive Consequences
-[e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-…
-Negative Consequences
-[e.g., compromising quality attribute, follow-up decisions required, …]
-…
+### Resulting Script or Report
+
+analysis_data_clickmeeting.Rmd
+
+### Positive Consequences or Negative Consequences <!-- optional -->
+
+* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
+* …
