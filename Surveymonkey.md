@@ -11,10 +11,15 @@ Problem: Separate Entitäten für einen Datensatz: Die CollectorList.csv enthäl
 
 Erstellen eines Scripts, um die Daten zu kombinieren. Die finale "joined" Tabelle mit Items und Collectors wird als csv und xlsx abgespeichert, um weiter berarbeitet werden zu können.
 
-### Resulting Script or Report
+### Relating Script or Report
 
 `aggregate_surveys.R`
 `helpers.R`
+
+### Outcome
+
+`responses_joined.csv `
+`sponses_joined.xlsx`
 
 -------------------------
 
