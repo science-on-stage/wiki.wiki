@@ -12,9 +12,14 @@
 
 Because [justification. e.g., only option, which meets k.o. criterion | … | comes out best (see below)].
 
-### Resulting Script or Report
+### Relating Script or Report
 
-analysis_data_clickmeeting.Rmd
+`example.R`
+
+### Outcome
+
+`example.csv `
+`example.xlsx`
 
 ### Positive Consequences or Negative Consequences <!-- optional -->
 
