@@ -3,20 +3,21 @@
 ## [[numbered] short title of solved problem and solution]
 
 * Status: [proposed | rejected | accepted | deprecated |] <!-- optional -->
-* Deciders: [list everyone involved in the decision] <!-- optional -->
-* Date: [YYYY-MM-DD when the decision was last updated] <!-- optional -->
+* Deciders: Malte, Daniela 
+* Date: [2021-06-29] 
 
 ### Context and Problem Statement (Issue)
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
+Problem: Separate Entitäten für einen Datensatz: Die CollectorList.csv enthält Metainformationen zu den Webinaren (v.a. Name und Datum des Webinars), Feedback*.csv enthält Antworten zu einzelnen Survey-Items. Darüber hinaus leigt eine Trennung zwischen "DE"- bzw. "EU"-Workshops vor. Wie können diese Daten kombiniert werden, um sie dann auszuwerten?
 
 ### Decision Outcome
 
-Because [justification. e.g., only option, which meets k.o. criterion | … | comes out best (see below)].
+Erstellen eines Scripts, um die Daten zu kombinieren. Die finale "joined" Tabelle mit Items und Collectors wird als csv und xlsx abgespeichert, um weiter berarbeitet werden zu können.
 
 ### Resulting Script or Report
 
-analysis_data_clickmeeting.Rmd
+`aggregate_surveys.R`
+`helpers.R`
 
 ### Positive Consequences or Negative Consequences <!-- optional -->
 
