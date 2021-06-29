@@ -1,6 +1,4 @@
-Welcome to the science-on-stage wiki!
-
-## [short title of solved problem and solution]
+## [[numbered] short title of solved problem and solution]
 
 * Status: [proposed | rejected | accepted | deprecated | <!-- optional -->
 * Deciders: [list everyone involved in the decision] <!-- optional -->
