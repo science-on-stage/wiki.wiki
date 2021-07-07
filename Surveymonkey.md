@@ -3,26 +3,26 @@
 * Deciders: Malte, Daniela 
 * Date: 2021-07-07 
 
-## 0. Summary
+## Summary
 
-### 0.1 Context and Problem Statement (Issue)
+### Context and Problem Statement (Issue)
 
 Problem: Separate Entitäten für einen Datensatz: Die `CollectorList.csv` enthält Metainformationen zu den Webinaren (v.a. Name und Datum des Webinars), `Feedback*.csv` enthält Antworten zu einzelnen Survey-Items. Darüber hinaus liegt eine Trennung zwischen "DE"- bzw. "EU"-Workshops vor. Wie können diese Daten kombiniert werden, um sie dann auszuwerten?
 
-### 0.2 Decision Outcome
+### Decision Outcome
 
 Erstellen eines Skriptes, um die Daten zu kombinieren. Die finale "joined" Tabelle mit Items und Collectors wird als csv und xlsx abgespeichert. Sie dient als Ausgangspunkt für [automatisierte Reports](LINK TBD) sowie einzelne manuelle *ad hoc*-Reports.
 
-### 0.3 Relating Script or Report
+### Relating Script or Report
 
 `scripts/surveymonkey/01_aggregate_surveys.R`
 `scripts/surveymonkey/helpers.R`
 
-### 0.4 Required Input
+### Required Input
 
 `data/raw/Webinare/Surveymonkey (DE|EU)/*.csv`
 
-### 0.5 Outcome
+### Outcome
 
 `data/processed/surveymonkey/collectors.csv`
 `data/processed/surveymonkey/collectors.xlsx`
@@ -31,7 +31,7 @@ Erstellen eines Skriptes, um die Daten zu kombinieren. Die finale "joined" Tabel
 
 -------------------------
 
-## 1. Context and Problem Statement (Issue)
+## Context and Problem Statement (Issue)
 
 Zu jedem Seminar legt *Science on Stage* bis zu 3 anonymisierte Umfragen bei *Surveymonkey* an und versendet die Links an Teilnehmer des Webinars:
 
@@ -48,7 +48,7 @@ Diese Daten liegen für "DE"- bzw. "EU"-Workshops getrennt vor, da auch der manu
 
 Ziel dieses Teilproblems ist es, die Daten, die sich in verschiedenen Quelldateien befinden, einheitlich und *auswertbar* zusammenzuführen, um weitergehende Analysen zu ermöglichen [siehe z.B. automatisiertes Reporting](LINK TBD).
 
-## 2. Umsetzung
+## Umsetzung
 
 Das zentrale Element ist das Skript `scripts/surveymonkey/01_aggregate_surveys.R`. Es sucht zunächst in den Verzeichnissen `data/raw/Webinare/Surveymonkey DE` sowie `data/raw/Webinare/Surveymonkey EU` rekursiv nach **allen** `.csv`-Dateien, und liest diese ein. Dabei werden nur Dateien, die exakt `CollectorList.csv` genannt sind, als Webinar-Metainformationen eingelesen. **Alle anderen** `.csv`'s werden als Antworten zu Surveys eingelesen und im entsprechenden Format erwartet. Demnach sollten in den obig genannten Ordnern nur `.csv's` abgelegt werden, die über einen Export bei Surveymonkey generiert wurden (@Daniela: die Umsetzung mit der Namen-Dichotomie richtet sich an der Projekt-Ordnerstruktur aus. Das lässt sich aber relativ leicht anpassen.). Die Daten dieses zweiten Typs werden auch gleich bereinigt. Dafür wird die Funktion `load_svm_export` aus dem *Low Level-Skript* `helpers.R` verwendet. Beim Import je Datensatz wird eine zusätzliche Spalte erstellt, die den *EU/DE*-Scope kennzeichnet.
 
@@ -59,12 +59,12 @@ In *R* werden Dateien des gleichen Typs *zeilenweise* aneinandergehängt, sodass
 
 Anschließend bringt das Skript die beiden Datentypen über einen *Join* zusammen. Dabei wird die von *Surveymonkey* vergebene *Collector ID* als *Join-Variable* verwendet. Der dadurch entstehende Datensatz wird unter dem Namen `responses_joined` als `.csv` und `.xlsx` im Pfad `data/processed/surveymonkey` abgespeichert. Auch der Datensatz mit Metainformationen zu den Webinaren wird dort unter dem Namen `collectors` abgelegt. Die abgelegten Dateien können für ad-hoc-Anfragen und Auswertungen verwendet werden, sollten aber vorzugsweise nicht verändert oder verschoben werden.
 
-## 3 Relating Script or Report
+## Relating Script or Report
 
-* `scripts/surveymonkey/01_aggregate_surveys.R`: enthält die [oben beschriebene](2.-umsetzung) *High-Level-Logik*, um die Daten einzulesen, zu reinigen, zusammenzuführen und abzuspeichern.
+* `scripts/surveymonkey/01_aggregate_surveys.R`: enthält die [oben beschriebene](#umsetzung) *High-Level-Logik*, um die Daten einzulesen, zu reinigen, zusammenzuführen und abzuspeichern.
 * `scripts/surveymonkey/helpers.R`: enthält *Low-Level-Funktionen*, die u.a. in `scripts/surveymonkey/01_aggregate_surveys.R` ausgeführt werden. Dazu gehört ein *Wörterbuch*, dass es ermöglicht, Fragen auf Deutsch und Englisch zusammenzufassen.
 
-## 4 Required Input
+## Required Input
 
 * `data/raw/Webinare/Surveymonkey DE/*.csv`: Daten in diesem Ordner werden als `DE`-Webinare gekennzeichnet.
 * `data/raw/Webinare/Surveymonkey EU/*.csv`: Daten in diesem Ordner werden als `EU`-Webinare gekennzeichnet.
