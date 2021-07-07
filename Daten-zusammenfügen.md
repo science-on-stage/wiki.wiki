@@ -11,7 +11,7 @@ Problem: Separate Entitäten für einen Datensatz: Die `CollectorList.csv` enth�
 
 ### Decision Outcome
 
-Erstellen eines Skriptes, um die Daten zu kombinieren. Die finale "joined" Tabelle mit Items und Collectors wird als csv und xlsx abgespeichert. Sie dient als Ausgangspunkt für [automatisierte Reports](#automatisierte-reports) sowie einzelne manuelle *ad hoc*-Reports.
+Erstellen eines Skriptes, um die Daten zu kombinieren. Die finale "joined" Tabelle mit Items und Collectors wird als csv und xlsx abgespeichert. Sie dient als Ausgangspunkt für [[automatisierte Reports|automatisierte Reports]] sowie einzelne manuelle *ad hoc*-Reports.
 
 ### Relating Script or Report
 
@@ -46,7 +46,7 @@ Da wir keinen Zugriff auf die *Surveymonkey API* haben, muss der Export nach wie
 
 Diese Daten liegen für "DE"- bzw. "EU"-Workshops getrennt vor, da auch der manuelle Export von Surveymonkey einzeln erfolgt (@Daniela: stimmt das?). **Prozesstechnisch startet der von Correlaid begleitete *Surveymonkey*-Workstream also erst mit dem Auffinden und Einlesen dieser `.csv`-Dateien.**
 
-Ziel dieses Teilproblems ist es, die Daten, die sich in verschiedenen Quelldateien befinden, einheitlich und *auswertbar* zusammenzuführen, um weitergehende Analysen zu ermöglichen [siehe z.B. automatisiertes Reporting](#automatisierte-reports).
+Ziel dieses Teilproblems ist es, die Daten, die sich in verschiedenen Quelldateien befinden, einheitlich und *auswertbar* zusammenzuführen, um weitergehende Analysen zu ermöglichen (siehe z.B. [[automatisiertes Reporting|automatisierte Reports]]).
 
 ## Umsetzung
 
