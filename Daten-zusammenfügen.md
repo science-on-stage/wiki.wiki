@@ -1,4 +1,4 @@
-# Separate csv-Dateien aus Surveymonkey mit Skript in einheitlichen Datensatz verwandeln
+# Separate csv-Dateien aus Surveymonkey zusammenfügen und via Skript in einheitlichen Datensatz verwandeln
 
 * Deciders: Malte, Daniela 
 * Date: 2021-07-07 
