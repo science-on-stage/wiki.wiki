@@ -50,9 +50,9 @@ Ziel dieses Teilproblems ist es, die Daten, die sich in verschiedenen Quelldatei
 
 ## 2. Umsetzung
 
-Das zentrale Element ist das Skript `scripts/surveymonkey/01_aggregate_surveys.R`. Es sucht zunächst in den Verzeichnissen `data/raw/Webinare/Surveymonkey DE` sowie `data/raw/Webinare/Surveymonkey EU` rekursiv nach **allen** `.csv`-Dateien, und liest diese ein. Dabei werden nur Dateien, die exakt `CollectorList.csv` genannt sind, als Webinar-Metainformationen eingelesen. **Alle anderen** `.csv`'s werden als Antworten zu Surveys eingelesen und im entsprechenden Format erwartet.^[Demnach sollten in den obig genannten Ordnern nur `.csv's` abgelegt werden, die über einen Export bei Surveymonkey generiert wurden. (@Daniela: die Umsetzung mit der Namen-Dichotomie richtet sich an der Projekt-Ordnerstruktur aus. Das lässt sich aber relativ leicht anpassen.)] Die Daten dieses zweiten Typs werden auch gleich bereinigt. Dafür wird die Funktion `load_svm_export` aus dem *Low Level-Skript* `helpers.R` verwendet. Beim Import je Datensatz wird eine zusätzliche Spalte erstellt, die den *EU/DE*-Scope kennzeichnet.
+Das zentrale Element ist das Skript `scripts/surveymonkey/01_aggregate_surveys.R`. Es sucht zunächst in den Verzeichnissen `data/raw/Webinare/Surveymonkey DE` sowie `data/raw/Webinare/Surveymonkey EU` rekursiv nach **allen** `.csv`-Dateien, und liest diese ein. Dabei werden nur Dateien, die exakt `CollectorList.csv` genannt sind, als Webinar-Metainformationen eingelesen. **Alle anderen** `.csv`'s werden als Antworten zu Surveys eingelesen und im entsprechenden Format erwartet. Demnach sollten in den obig genannten Ordnern nur `.csv's` abgelegt werden, die über einen Export bei Surveymonkey generiert wurden (@Daniela: die Umsetzung mit der Namen-Dichotomie richtet sich an der Projekt-Ordnerstruktur aus. Das lässt sich aber relativ leicht anpassen.). Die Daten dieses zweiten Typs werden auch gleich bereinigt. Dafür wird die Funktion `load_svm_export` aus dem *Low Level-Skript* `helpers.R` verwendet. Beim Import je Datensatz wird eine zusätzliche Spalte erstellt, die den *EU/DE*-Scope kennzeichnet.
 
-In *R* werden Dateien des gleichen Typs *zeilenweise* aneinandergehängt, sodass - analog zu den zwei Dateitypen in den Quelldateien - 2 "große" Datensätze entstehen:
+In *R* werden Dateien des gleichen Typs *zeilenweise* aneinandergehängt, sodass - analog zu den zwei Dateitypen in den Quellverzeichnissen - 2 "große" Datensätze entstehen:
 
 1. Datensatz mit Metainformationen zu den Webinaren (eine Zeile entspricht einem Webinar)
 2. Datensatz mit Antworten zu einzelnen Survey-Fragen (eine Zeile entspricht einem Webinar-Teilnehmer)
@@ -61,8 +61,8 @@ Anschließend bringt das Skript die beiden Datentypen über einen *Join* zusamme
 
 ## 3 Relating Script or Report
 
-* `scripts/surveymonkey/01_aggregate_surveys.R`: enthält die oben beschriebene *High-Level-Logik*, um die Daten einzulesen, zu reinigen, zusammenzuführen und abzuspeichern.
-`scripts/surveymonkey/helpers.R`: enthält *Low-Level-Funktionen*, die u.a. in `scripts/surveymonkey/01_aggregate_surveys.R` ausgeführt werden.
+* `scripts/surveymonkey/01_aggregate_surveys.R`: enthält die [oben beschriebene](2.-umsetzung) *High-Level-Logik*, um die Daten einzulesen, zu reinigen, zusammenzuführen und abzuspeichern.
+* `scripts/surveymonkey/helpers.R`: enthält *Low-Level-Funktionen*, die u.a. in `scripts/surveymonkey/01_aggregate_surveys.R` ausgeführt werden. Dazu gehört ein *Wörterbuch*, dass es ermöglicht, Fragen auf Deutsch und Englisch zusammenzufassen.
 
 ## 4 Required Input
 
