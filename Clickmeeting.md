@@ -4,13 +4,13 @@
 
 ## Zusammenfassung
 ### Context and Problem Statement (Issue)
-Problem/Questions: 
+Problems/Questions: 
 1. Who are SonS Webinar attendees and what are they interested in? 
 1. How can webinar times/dates be optimized for maximum attendance?
 1. Semi-automatisation of data compilation, processing/cleaning and report generation.
 
 **Note:** Clickmeeting (and Microsoft Teams) data concerns registrations and attendees of SonS Webinars. All data from these sources contains personal data about attendees and is subject to GDPR data protection regulations. Neither the raw, nor the cleaned data can be synced to Github or any other (unsecured) database and these datasets must be protected at all times. Only the final report can be freely shared.
-{: .note}
+
 
 ### Decision Outcome
 **Workflow:** 
