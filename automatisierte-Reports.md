@@ -5,7 +5,7 @@
 
 ### Context and Problem Statement (Issue)
 
-Im *Surveymonkey*-Datenfluss werden zunächst die Daten aus verschiedenen Quelldateien zusammengefasst (siehe [[Daten zusammenfügen|Daten zusammenfügen]]). Der prozessual nächste Schritt ist die Auswertung der Rohdaten. Bislang geschah dies weitestgehend unsystematisch und manuell. Anliegen dieses Teilprozesses ist es, diesen Prozess zu (teil-)automatisieren. Dieses Dokument beschreibt den Vorgang zur Erstellung eines einzelnen Reports und die zugrunde liegenden Mechaniken. [[Alle Webinar-Reports erstellen|Alle Webinar-Reports erstellen]] dokumentiert die Erstellung eines Reports zu jedem vorhandenen Webinar in einem Schritt.
+Im *Surveymonkey*-Datenfluss werden zunächst die Daten aus verschiedenen Quelldateien zusammengefasst (siehe [[Daten zusammenfügen|Daten zusammenfügen]]). Der prozessual nächste Schritt ist die Auswertung der Rohdaten. Bislang geschah dies weitestgehend unsystematisch und manuell. Anliegen dieses Teilprozesses ist es, diesen Prozess zu (teil-)automatisieren. Dieses Dokument beschreibt den Vorgang zur Erstellung eines **einzelnen** Reports und die zugrunde liegenden Mechaniken. [[Alle Webinar-Reports erstellen|Alle Webinar-Reports erstellen]] dokumentiert die Erstellung eines Reports zu jedem vorhandenen Webinar in einem einzigen Schritt.
 
 ### Decision Outcome
 
@@ -43,7 +43,7 @@ Zu jedem Seminar legt *Science on Stage* bis zu 3 anonymisierte Umfragen bei *Su
 
 ## Anwendung
 
-Das R-Skript `02_write_report.R` im Pfad `scripts/surveymonkey/` muss geöffnet werden. Nach einem kurzen Setup, in dem die externen *Setup*-Skripte sowie die Liste mit verfügbaren Webinaren geladen werden, lassen sich die Funktionen `render_html` sowie `render_docx` ausführen, um einen Report im *HTML* bzw. *Word*-Format zu erstellen. In beiden Fällen öffnet sich zunächst ein neues Fenster, um den Report zu parametrisieren. Die Optionen umfassen:
+Das R-Skript `02_write_report.R` im Pfad `scripts/surveymonkey/` muss geöffnet werden. Nach einem kurzen Setup, in dem die externen *Setup*-Skripte geladen werden, lassen sich die Funktionen `render_html` sowie `render_docx` ausführen, um einen Report im *HTML* bzw. *Word*-Format zu erstellen. In beiden Fällen öffnet sich zunächst ein neues Fenster, um den Report zu parametrisieren. Die Optionen umfassen:
  
 * Die Sprache, in der der Report geschrieben werden soll (Default: Deutsch)
 * Eine Auswahl mit den Namen der auszuwertenden Webinaren. Es sind alle Webinare gelistet, die in der Datei `data/processed/surveymonkey/collectors.csv` existieren. (um diese Datei mit neueren Einträgen zu versehen, siehe [[Daten zusammenfügen|Daten zusammenfügen]]). Es können mehrere Seminare gleichzeitig ausgewählt werden.
@@ -78,14 +78,26 @@ Der Nutzer/Die Nutzerin kann optional einen Namen der Output-Datei angeben. Wenn
 * Ist genau ein Webinar ausgewählt: der Name der Output-Datei ist eine bereinigte Version dieses Webinars
 * Ist mehr als ein Webinar ausgewählt: der Name der Output-Datei ist ein *Timestamp*, z.B. `x2021_07_21_15_57_56.html`
 
+**Achtung:** Beim Knitten innerhalb `scripts/surveymonkey/Survey.Rmd` wird der generierte Report unter `scripts/surveymonkey/temporary` abgespeichert. Dies kann z.B. zwecks *Troubleshooting* nützlich sein. Generell ist jedoch die Nutzung der Funktionen `render_html` und `render_docx` empfohlen. Diese
+verschieben den Report in die dedizierten Verzeichnisse `reports/html/` bzw. `reports/word/` und führen die oben beschriebene Logik zur Datei-Umbenennung durch.
+
 ## Umsetzung
+
+Dieses Kapitel beschreibt die technische Umsetzung des Reports im Detail. Der Inhalt ist für die reine Anwendung der Applikation nicht notwendig.
+
+
 
 **TBD** (Umsetzung noch nicht 100% klar)
 
 ## Relating Script or Report
 
-**TBD** (Umsetzung noch nicht 100% klar)
+* `scripts/surveymonkey/02_write_report.R`: enthält die [oben beschriebene](#anwendung) *High-Level-Logik*, um das Parametrisierungs-Fenster aufzurufen sowie den angeforderten Reports zu generieren und abzuspeichern.
+* `scripts/surveymonkey/Survey.Rmd`: enthält das "Rezept", um einen Report zu generieren. 
+* `scripts/surveymonkey/helpers.R`: enthält *Low-Level-Funktionen*, die u.a. in `scripts/surveymonkey/Survey.Rmd` ausgeführt werden. Dazu gehört ein *Wörterbuch*, dass es ermöglicht, Fragen auf Deutsch und Englisch zusammenzufassen.
+* `scripts/ci.R`: Projektübergreifende Visualisierungsstandards (ausschließlich Optik).
+* `scripts/SonS_design.css`: allgemeine Stylinginformationen zum Report (ausschließlich Optik).
 
-## Required Input
+### Required Input
 
-**TBD** (Umsetzung noch nicht 100% klar)
+* `data/processed/surveymonkey/collectors.csv`: Wird erstellt in [[Daten zusammenfügen|Daten zusammenfügen]]
+* `data/processed/surveymonkey/responses.csv`: Wird erstellt in [[Daten zusammenfügen|Daten zusammenfügen]]
