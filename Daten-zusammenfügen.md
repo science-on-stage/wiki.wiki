@@ -72,27 +72,7 @@ Anschließend bringt das Skript die beiden Datentypen über einen *Join* zusamme
 ***
 
 
-## Auswertungsbedarf/Anforderungen
-
-Die Umfragen auf Surveymonkey eröffnen drei (?) Arten von Auswertungsmöglichkeiten:
-
-1. Auswertung einzelner Webinare für interne Zwecke und als Feedback für Dozenten
-2. (regelmäßige) aggregierte Auswertung der Surveys (z.B. wie erfahren die Leute von den Webinaren) über verschiedene Workshops hinweg
-3. ad hoc-Auswertungen
-
-## 1. Auswertung/Feedback einzelne Webinare
-
-#### Beschreibung
-
-Nach Abschluss eines Online-Webinars evaluiert *Science on Stage* das über *Surveymonkey* eingesammelte Feedback. Die "Insights" werden dann gefiltert (!) an den Dozenten des Webinars weitergeleitet. Da die Umfragen zwischen den Webinaren gleich sind, lassen sich standardisierte Plots und Tabellen definieren und generalisiert implementieren.
-
-#### vorgeschlagene Umsetzung: *RMarkdown*
-
-Wir erstellen eine *RMarkdown*-Datei mit einem Parameter, der ein bestimmtes Webinar eindeutig identifiziert (z.B. `CollectorName` oder `CollectorID`). Mit dieser Information durchsucht *R* die `.csv`-Dateien auf dem Laufwerk nach allen Antworten zu diesem Webinar und erstellt einen Bericht mit (noch detailliert zu definierenden) Plots und Tabellen. Da nicht alle Informationen an den Dozenten weitergeleitet werden, ist es denkbar, zwei Versionen zu erstellen, eine für interne Zwecke, eine zum Weiterversand. Mitarbeiter von *Science on Stage* müssen zur Erstellung des automatisierten Reports lediglich den Webinar-Parameter anpassen und die Datei dann ausführen.
-
-
-
-#### offene Fragen
+#### Q&A
 
 **Q:** In der CorrelCloud sind gibt es genau *4* *.csv*-Dateien, die *Surveymonkey* betreffen (`CollectorList.csv` und *Feedback*.csv*, jeweils für **DE** und **EU**.). Ist das im Live-Betriebgleich oder verstecken sich die Daten in einer Vielzahl von  Dateien? Wenn Letzteres, wie konsistent sind diese in den dafür vorgesehenen Ordnern abgespeichert und benannt?
 > **A:** Es gibt noch ältere Daten bei denen es eine csv je Webinar gibt, aber die müssen nicht unbeding eingebunden werden. Letztendlich sollte es je 4 Dateien pro "Art" der Umfrage (Direkt danach, 3 Monate danach, 6 Monate danach"). Die Bennenung können wir selber wählen. Irgendwie sollte man noch die Daten mit den Webinardanwesendheitsdaten matchen.
