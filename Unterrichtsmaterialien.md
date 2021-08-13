@@ -44,7 +44,7 @@ The same logic applies to data stored in `data/processed/Unterrichtsmaterialien/
 
 The process requires you to have the permission to use the Matomo API. To put it differently: you need authorization tokens for both websites. [Here](https://matomo.org/faq/general/faq_114/) are some information on how to get them. Having these tokens, you need to store them in your Renvironment. This can be done as follows:
 1. Execute `file.edit("~/.Renviron")`. This will open an `.Renviron` file.
-2. Add two lines, namely: `MATOMO_TOKEN_DE = "your-de-token-goes-here"` and `MATOMO_TOKEN_EU = "your-de-token-goes-here"`.
+2. Add two lines, namely: `MATOMO_TOKEN_DE = "your-de-token-goes-here"` and `MATOMO_TOKEN_EU = "your-eu-token-goes-here"`. And enter your tokens as characters.
 3. Re-start R Studio.
 4. Done.
 
