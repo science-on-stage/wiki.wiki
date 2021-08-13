@@ -1,7 +1,7 @@
 ## [[numbered] short title of solved problem and solution]
 
 * Status: [proposed] <!-- optional -->
-* Deciders: Daniela, Lynn, Hauke <!-- optional -->
+* Deciders: Daniela, Linn, Hauke <!-- optional -->
 * Date: 2021-08-13 <!-- optional -->
 
 ### Context and Problem Statement (Issue)
