@@ -17,7 +17,11 @@ Problems/Questions:
 1. **Download data from Clickmeeting API using `scrape_clickmeeting_data.R`.** This script defines four functions for downloading data from the Clickmeeting API. CSV-files created with these are always semi-colon-separated for compatibility with German devices.
     1. `download_meetings_and_sessions()` generates a list of all meetings and sessions that can be downloaded from the API in the `raw` subfolder (path: `data`/`raw`/`Webinare`/`api_clickmeeting/meetings_and_sessions.csv`). 
     2. `download_registrations_and_attendees()` downloads registration and attendee data (e.g., subjects they are interested in, country of origin, device used...) for an individual webinar. It takes a `meeting_id` and a `session_id` as input (these can be taken from `meetings_and_sessions.csv` for example). The data are saved in `data`/`raw`/`Webinare`/`api_clickmeeting/sessions`. Each file name contains (in this order): 
-        1. the date of the meeting, a meeting-ID, the number of that session within this particular meeting, . Files for Microsoft Teams data start with "MT" to indicate their source.
+        1. Date of the meeting
+        2. Meeting-ID
+        3. Number of session within this particular meeting
+        4. Session-ID
+        5. Abbreviated meeting name
     3. `update_registrations_and_attendees()` synchronizes registration and attendee data in `sessions` with the API. If there are webinars available in the API whose registration and attendee data haven't been downloaded, they will be downloaded. If there are registration and attendee data in `sessions` that are not available in the API, no action will be taken (i.e. they will not be deleted). If any data are downloaded incorrectly the can be redownloaded using `download_registrations_and_attendees()`.
     4. `merge_all_registrations_and_attendees_data()` aggregates all individual files contained in `sessions` (i.e. registration and attendee data for individual webinars) into one file named `registrations_attendees_all.csv` in `data`/`raw`/`Webinare`/`api_clickmeeting`.
 
