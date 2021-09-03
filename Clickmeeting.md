@@ -1,4 +1,3 @@
-## Daten bereinigen und zusammenfügen
 * Deciders: Daniela, Angela, Flo, Tim
 * Datum: 2021-07-14
 
@@ -13,7 +12,7 @@ Problems/Questions:
 
 ## Workflow summary: scripts and reports
 
-1. `01_scrape_clickmeeting_data.R` [see Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)
-2. `02_process_data_clickmeeting.Rmd`[see Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)
-3. in `reports/Rmd`:`clickmeeting_render_html|word|pdf.R` to run `03_analysis_data_clickmeeting.Rmd`and generate the desired report format (saved in the appropriate subfolders in `reports`. [see Webinar Reports erstellen](Webinar-Reports-erstellen)
+1. `01_scrape_clickmeeting_data.R`: download data from Clickmeeting API ([see Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)).
+2. `02_process_data_clickmeeting.Rmd`: merge downloaded datga with Microsoft Teams data, process and clean it so it can be used in the reports ([see Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)).
+3. in `reports/Rmd`:`clickmeeting_render_html|word|pdf.R` to run `03_analysis_data_clickmeeting.Rmd`and generate the desired report format (saved in the appropriate subfolders in `reports` ([see Webinar Reports erstellen](Webinar-Reports-erstellen)).
 
