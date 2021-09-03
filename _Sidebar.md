@@ -1,6 +1,6 @@
 ### [Home](home)
 ### [Clickmeeting](Clickmeeting)
-- [Daten bereinigen](Daten-bereinigen)
+- [Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)
 - [Webinar Reports erstellen](Webinar-Reports-erstellen)
 ### Surveymonkey
 - [Daten zusammenfügen](Daten-zusammenfügen)
