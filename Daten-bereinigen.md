@@ -1,4 +1,4 @@
-### Workflow: Data processing and cleaning
+## Data processing and cleaning
 
 1. **Download data from Clickmeeting API using `01_scrape_clickmeeting_data.R`.** This script defines four functions for downloading data from the Clickmeeting API. CSV-files created with these are always semi-colon-separated for compatibility with German devices.
     1. `download_meetings_and_sessions()` generates a list of all meetings and sessions that can be downloaded from the API in the `raw` subfolder (path: `data`/`raw`/`Webinare`/`api_clickmeeting/meetings_and_sessions.csv`). 
