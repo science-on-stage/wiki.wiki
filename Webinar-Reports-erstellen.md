@@ -1,6 +1,6 @@
 ## Generating reports
 
-1. **Analyse data and generate report by running `03_analysis_data_clickmeeting.Rmd`_indirectly (see section 4.)._** This script is an Rmd file, which enables the generation of HTML, Microsoft Word or PDF reports. This script summarises the data to answer questions 1. and 2. through filterable HTML tables and additional (but not essential) graphs. Each report will be saved to the `reports`/`html|word|pdf` subfolders as applicable. 
+1. **Analyse data and generate report by running `03_analysis_data_clickmeeting.Rmd`_indirectly (see section 4.)._** This script is an Rmd file, which enables the generation of HTML, Microsoft Word or PDF reports. This script summarises the data to answer questions 1. and 2., outlined in the [Clickmeeting](Clickmeeting) homepage, through filterable HTML tables and additional (but not essential) graphs. Each report will be saved to the `reports`/`html|word|pdf` subfolders as applicable. 
 Through a user interface generated after initializing the report compilation, the user can decide how much data each iteration of the report should analyse, i.e., whether to select all data from the past year, past 6 months or other duration, and/or whether only one or a selection of meetings should be selected. 
       * **How the filtering user interface works:** 
           1. Select the desired language of the report (DE: Deutsch, EN: English).
