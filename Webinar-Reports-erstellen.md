@@ -11,6 +11,7 @@ Through a user interface generated after initializing the report compilation, th
 **Coming soon:** We may include the option to name your output file before step e. If no input is given for the file name, the report will be named the same as the RMarkdown file in the appropriate subfolder. 
 
 1. As mentioned in section 3., the script `03_analysis_data_clickmeeting.Rmd` should be called _indirectly,_ because there are several short scripts which allow you to generate the report in the desired format (html, word, or pdf [_You can also generate an html report by choosing `knit with parameters` in the `knit` button from `03_analysis_data_clickmeeting.Rmd` but you cannot choose a different output format if you do this, and the report will then be saved in the same folder as the .Rmd file_]). There are 3 R scripts (.R) for this purpose in the `reports/Rmd` subfolder: 
-       1. `clickmeeting_render_html.R` for html reports (this format allows for interactive filtering within the generated tables and overall looks better), 
+       
+      1. `clickmeeting_render_html.R` for html reports (this format allows for interactive filtering within the generated tables and overall looks better), 
       1. `clickmeeting_render_word.R` for reports in Microsoft Word (.docx) format, using the template in the `misc` subfolder, and 
       1. `clickmeeting_render_pdf.R` for pdf reports (these are the most difficult to format so you may want to save the .docx reports as pdf to preserve the nicer formatting).   
