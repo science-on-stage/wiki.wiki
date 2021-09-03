@@ -1,8 +1,7 @@
 * Deciders: Daniela, Angela, Flo, Tim
 * Datum: 2021-07-14
 
-## Zusammenfassung
-### Context and Problem Statement (Issue)
+## Context and Problem Statement (Issue)
 Problems/Questions: 
 1. Who are SonS Webinar attendees and what are they interested in? 
 1. How can webinar times/dates be optimized for maximum attendance?
