@@ -14,4 +14,4 @@ Through a user interface generated after initializing the report compilation, th
        
       1. `clickmeeting_render_html.R` for html reports (this format allows for interactive filtering within the generated tables and overall looks better), 
       1. `clickmeeting_render_word.R` for reports in Microsoft Word (.docx) format, using the template in the `misc` subfolder, and 
-      1. `clickmeeting_render_pdf.R` for pdf reports (these are the most difficult to format so you may want to save the .docx reports as pdf to preserve the nicer formatting).   
+      1. `clickmeeting_render_pdf.R` for pdf reports (these are the most difficult to format so you may want to save the .docx reports as pdf to preserve the nicer formatting). **Note:** You need to have LaTex installed on your device to render the report directly to pdf. RStudio should notify you of this when you open the script (a message saying that you need LaTex to run the script, and do you want to install TinyTex, should appear at the top of the screen). There are several LaTex sources you can use, but TinyTex works well and is the one suggested by RStudio. 
