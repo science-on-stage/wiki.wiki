@@ -1,7 +1,7 @@
 # Separate csv-Dateien aus Surveymonkey zusammenfügen und via Skript in einheitlichen Datensatz verwandeln
 
 * Deciders: Malte, Daniela 
-* Date: 2021-07-07 
+* Date: 2021-09-19 
 
 ## Summary
 
@@ -56,6 +56,8 @@ In *R* werden Dateien des gleichen Typs *zeilenweise* aneinandergehängt, sodass
 
 1. Datensatz mit Metainformationen zu den Webinaren (eine Zeile entspricht einem Webinar)
 2. Datensatz mit Antworten zu einzelnen Survey-Fragen (eine Zeile entspricht einem Webinar-Teilnehmer)
+
+Diese werden ergänzt um die bereits existierenden Listen im Zielverzeichnis `data/processed/surveymonkey`. In dem Fall, dass alte Seminare in den Dateien im Zielverzeichnis noch existieren, aber in keiner der eingelesenen Dateien in `data/raw/Webinare/Surveymonkey (DE|EU)/*.csv` vorhanden sind, bleiben die Einträge dennoch erhalten. Sollten Duplikate (identifiziert über die von Surveymonkey vergebene `CollectorID`s und `Respondent ID`s) existieren, hat der neueste Eintrag Priorität (sofern identifizierbar).
 
 Anschließend bringt das Skript die beiden Datentypen über einen *Join* zusammen. Dabei wird die von *Surveymonkey* vergebene *Collector ID* als *Join-Variable* verwendet. Der dadurch entstehende Datensatz wird unter dem Namen `responses_joined` als `.csv` und `.xlsx` im Pfad `data/processed/surveymonkey` abgespeichert. Auch der Datensatz mit Metainformationen zu den Webinaren wird dort unter dem Namen `collectors` abgelegt. Die abgelegten Dateien können für ad-hoc-Anfragen und Auswertungen verwendet werden, sollten aber vorzugsweise nicht verändert oder verschoben werden.
 
