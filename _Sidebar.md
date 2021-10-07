@@ -7,5 +7,6 @@
 - [automatisierte Reports](automatisierte-reports)
 - [Alle Webinar Reports erstellen](Alle-Webinar-Reports-erstellen)
 ### Web Tracking
-- [Unterrichtsmaterialien](Unterrichtsmaterialien)
+- [Update Unterrichtsmaterialien](Update-Unterrichtsmaterialien)
+- [Viz Unterrichtsmaterialien](Visualize-Unterrichtsmaterialien)
 - Traffic Dashboard
