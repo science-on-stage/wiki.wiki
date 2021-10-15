@@ -19,5 +19,4 @@ Each graph shown in the popup-window will be saved as a `.jpg` image to the `/mi
 4. Choose a starting and end date (date range), to select the time frame in which you like to see the data analyzed. 
 5. Finally, filter whether you like to see the Matomo category downloads numbers from EU, DE or both. 
 5. If you want to name the output file, write the desired name in the designated textbox. Each new title will have to end with ".jpg" to create an image file. If you do not insert a custom filename, the jpg will automatically be labeled with the given standard text. Note, for files not to overwrite each other, you **have** to change the filename. 
-
-6. Once you're satisfied with your selections, click on `Knit` to generate the `.jpg` and return to the Console in RStudio.
+6. Once you're satisfied with your selections, click on `Knit` to generate the `.jpg`. The file will be saved in the `misc/matomo_graph_images/` folder. Next, another popup-window should open, showing the plot and table. 
