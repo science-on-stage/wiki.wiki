@@ -12,6 +12,8 @@ The general workflow when working with renv is:
 * Continue working on your project, installing and updating R packages as needed.
 * Call renv::snapshot() again to save the state of your project library if your attempts to update R packages were successful, or call renv::restore() to revert to the previous state as encoded in the lockfile if your attempts to update packages introduced some new problems.Work in the project as normal, installing and removing new R packages as they are needed in the project,
 
+https://rstudio.github.io/renv/articles/renv.html
+
 ## Collaboration
 
 1. If you’re planning to collaborate with others using renv, we recommend the following steps to get started:
@@ -26,3 +28,4 @@ The general workflow when working with renv is:
 
 For more information on collaboration strategies, please visit environments.rstudio.com.
 
+https://rstudio.github.io/renv/articles/collaborating.html
