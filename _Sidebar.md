@@ -1,6 +1,6 @@
 ### [Home](home)
 ### renv
-- [installiertes renv-Package um später Paketkonflikte zu vermeiden](https://github.com/CorrelAid/science-on-stage/wiki/renv)
+- [Vermeidung von zukünftigen Paketkonflikten](https://github.com/CorrelAid/science-on-stage/wiki/renv)
 ### [Clickmeeting](Clickmeeting)
 - [Daten herunterladen und bereinigen](Daten-herunterladen-und-bereinigen)
 - [Webinar Reports erstellen](Webinar-Reports-erstellen)
