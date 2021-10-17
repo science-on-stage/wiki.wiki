@@ -11,4 +11,3 @@
 ### Web Tracking
 - [Update Unterrichtsmaterialien](Update-Unterrichtsmaterialien)
 - [Visualizing Class Material Download Data from Matomo](https://github.com/CorrelAid/science-on-stage/wiki/Visualizing-Class-Material-Download-Data-from-Matomo)
-- Traffic Dashboard
