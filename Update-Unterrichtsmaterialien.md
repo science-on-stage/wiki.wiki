@@ -1,16 +1,8 @@
-## [[numbered] short title of solved problem and solution]
-
-* Status: [proposed] <!-- optional -->
-* Deciders: Daniela, Linn, Hauke <!-- optional -->
-* Date: 2021-08-13 <!-- optional -->
+## Update Class Material Download Data
 
 ### Context and Problem Statement (Issue)
 
-How many people downloaded pdf documents that relate to certain categories (or topics)? Use web tracking data reporting downloads of individual documents over time and aggregate them by website (EU vs. DE), category, year, month. Also put offline purchases of print documents into the mix.
-
-
-### Decision Outcome
-
+How many people downloaded pdf documents that relate to certain categories (or topics)? Use web tracking data that report downloads of individual documents over time and aggregate them by website (EU vs. DE), category, year, month. Also put offline purchases of print documents into the mix.
 
 
 ### Resulting Script or Report
@@ -28,7 +20,7 @@ The `data/processed/Unterrichtsmaterialien/`[Matomo.csv](https://github.com/Corr
 
 The file is created by rendering `reports/Rmd/`[updateDownloads.Rmd](https://github.com/CorrelAid/science-on-stage/blob/main/reports/Rmd/updateDownloads.Rmd), which also renders a secondary outcome: the equally named html file stored in `repots/html/`.
 
-The workflow described below also requires some manual input: The [Labelliste](https://github.com/CorrelAid/science-on-stage/blob/main/data/processed/Unterrichtsmaterialien/Labelliste%20DE%20Website_inkl%20SAP.xlsx), which maps so called Labels (i.e. paths to pdf documents) to categories, needs to be adjusted whenever there are new pdf documents that are not yet matched with categories. These adjustments will be saved such that the `Labelliste` is overwritten. As such, the `Labelliste` is both an input as well as an output.
+The workflow described below also requires some manual input: The [Labelliste](https://github.com/CorrelAid/science-on-stage/blob/main/data/processed/Unterrichtsmaterialien/Labelliste%20DE%20Website_inkl%20SAP.xlsx), which maps so called Labels (i.e. paths to pdf documents) to categories and needs to be adjusted whenever there are new pdf documents that are not yet matched with categories. These adjustments will be saved such that the `Labelliste` is overwritten. As such, the `Labelliste` is both an input as well as an output.
 
 The same logic applies to data stored in `data/processed/Unterrichtsmaterialien/`[Matomo_input.csv](https://github.com/CorrelAid/science-on-stage/blob/main/data/processed/Unterrichtsmaterialien/Matomo_input.csv) which lists the downloads per pdf document over time. Everytime the process is executed, new data are queried using the [Matomo API](https://developer.matomo.org/api-reference/reporting-api). These data are then appended to the input such that they do not need be queried once more.
 
@@ -37,7 +29,7 @@ The same logic applies to data stored in `data/processed/Unterrichtsmaterialien/
 - [Matomo_input.csv](https://github.com/CorrelAid/science-on-stage/blob/main/data/processed/Unterrichtsmaterialien/Matomo_input.csv) as described above.
 - [Labelliste](https://github.com/CorrelAid/science-on-stage/blob/main/data/processed/Unterrichtsmaterialien/Labelliste%20DE%20Website_inkl%20SAP.xlsx) as described above.
 - [Print_Bestellungen](https://github.com/CorrelAid/science-on-stage/blob/main/data/raw/Website_Unterrichtsmaterialien/Print%20Materialien%202020.xlsx) yields information about print orders by category.
-- [Erklaerungen](https://github.com/CorrelAid/science-on-stage/blob/main/data/raw/Website_Unterrichtsmaterialien/Kategorie%20Erkl%C3%A4rung.xlsx) tells us what the category codes actually mean.
+- [Erklaerungen](https://github.com/CorrelAid/science-on-stage/blob/main/data/raw/Website_Unterrichtsmaterialien/Kategorie%20Erkl%C3%A4rung.xlsx) tells us what the category codes actually mean and whether they can be categorized as SAP-funded.
 
 
 ### Dependencies
